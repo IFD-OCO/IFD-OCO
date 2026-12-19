@@ -15,6 +15,7 @@ Add-ons and notes for old hardware — tablets, routers and small boards — plu
 ### AI agent tools
 
 - **[wait-for-human-click](https://github.com/IFD-OCO/wait-for-human-click)** — Your agent needs you to sign in or approve something: it frames the exact button in red in Chrome and wakes up the moment you really click it. Single Node.js file over CDP, no dependencies, never clicks for you.
+- **[claude-model-fallback-alert](https://github.com/IFD-OCO/claude-model-fallback-alert)** — Claude Code hook that warns you the moment a session silently falls back to another model — common during bootloader, root and firmware work. `--scan-all` counts the fallbacks you already missed. Python standard library only.
 
 ## How I publish
 
