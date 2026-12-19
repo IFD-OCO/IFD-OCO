@@ -1,6 +1,6 @@
 # IFD-OCO
 
-Add-ons and notes for old hardware — tablets, routers and small boards — plus small Windows tools I use every day, published only after they pass on a real device.
+Add-ons and notes for old hardware — tablets, routers and small boards — plus small Windows and AI-agent tools I use every day, published only after they pass on a real device.
 
 ## Projects
 
@@ -12,9 +12,13 @@ Add-ons and notes for old hardware — tablets, routers and small boards — plu
 
 - **[voice-hold](https://github.com/IFD-OCO/voice-hold)** — Hold the right mouse button to dictate in the Claude desktop app; release to send. Uses Claude's own mic button, so no API key or extra speech engine. Built locally from source by the installer.
 
+### AI agent tools
+
+- **[wait-for-human-click](https://github.com/IFD-OCO/wait-for-human-click)** — Your agent needs you to sign in or approve something: it frames the exact button in red in Chrome and wakes up the moment you really click it. Single Node.js file over CDP, no dependencies, never clicks for you.
+
 ## How I publish
 
-- Every binary release ships SHA-256 checksums, and every tool comes with a matching uninstaller.
+- Every binary release ships SHA-256 checksums, and every tool that installs anything comes with a matching uninstaller.
 - Test notes say exactly what was tested, on how many devices, and what was not.
 - Third-party binaries are unmodified and come with their source and license.
 
